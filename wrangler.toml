@@ -1,0 +1,7 @@
+name = "telegraph-image"
+compatibility_date = "2024-09-23"
+pages_build_output_dir = "."
+
+[[kv_namespaces]]
+binding = "img_url"
+id = "0bf6faf4695e41a0b270b798d28b9ee6"
